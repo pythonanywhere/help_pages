@@ -166,6 +166,6 @@ boundary may be closed without further investigation.
 * We may pay upwards of US$1000 for bugs that we deem very high severity.
 * Payouts are made by PayPal, and you are responsible for any fees you incur receiving the payout.
 
-## Not a bugs - common source of security researchers confusion
+## Not a bug - common source of security researchers confusion
 
 * Users can create multiple accounts with one email.
