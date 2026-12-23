@@ -30,6 +30,8 @@ Some companies can provide you with a private HTTP proxy with a static IP
 address.  If all you need the static IP for is HTTP/HTTPS (and not, for example,
 MySQL or ODBC), then this is a good and reasonably priced solution.
 Here's one example: [BestProxyAndVPN](http://www.bestproxyandvpn.com).
+Another option is [Prontaro](https://prontaro.com/docs/outbound/proxy/), which
+provides one dedicated IPv4 address through an HTTP or SOCKS5 proxy (paid).
 
 Do note, though, that you'll need to configure your code to use the proxy.
 
